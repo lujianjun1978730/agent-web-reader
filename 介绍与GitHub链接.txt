@@ -1,0 +1,12 @@
+智能体联网阅读工作台（agent-web-reader）
+
+一个原创的中文 AI 技能：给 AI 智能体一条命令就能搜索和阅读公开网络内容——网页、GitHub、X、YouTube、Reddit、小红书——无需付费 API，结论带来源标注，可复核。
+
+GitHub 仓库：https://github.com/lujianjun1978730/agent-web-reader
+（仓库内有中英双语说明与安装说明，代码与文案均为原创）
+
+安装方式简述：
+方式一（Muse 技能）：把本文件夹放到 ~/workspace/custom-skills/agent-web-reader/，确认有 SKILL.md，在对话里说清想查什么即可。
+方式二（直接运行脚本）：只需要 Python 3.9+，无第三方包，运行 python3 scripts/web_reader.py demo 验证后即可使用各子命令。
+
+详细说明见包内《使用说明.txt》，实测记录见《测试记录.md》。
